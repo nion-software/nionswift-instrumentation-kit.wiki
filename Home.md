@@ -26,6 +26,8 @@ eels = stem.eels_camera
 
 ## Adjust an AS2 control.
 
+All values in AS2 controls are float data type.
+
 Passing values to SetValAndConfirm: the 1.0 refers to confirmation; 1.0 is nominal value; 3000 is ms to wait to reach that value, this function will return as soon as value has reached target value.
 
 The possible control values are available by examining AS2 controls and variables. All units are SI unless otherwise specified in AS2.
