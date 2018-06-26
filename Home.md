@@ -47,3 +47,6 @@ During scanning, the probe position will be None. When not scanning, you can set
 ```
 stem.probe_position = 0.5, 0.5  # put probe in the middle
 ```
+# Acquiring EELS or Ronchigram Synchronized with Scan
+
+TODO
