@@ -34,6 +34,14 @@ The possible control values are available by examining AS2 controls and variable
 energy_ev = stem.TryGetVal("DriftTubeLoss")
 stem.SetValAndConfirm("DriftTubeLoss", energy_ev + offset, 1.0, 3000)
 ```
+## Find the Last Scanned Image
+
+TODO
+
+## Determine FOV
+
+TODO
+
 ## Move the probe position manually
 
 The probe position is a tuple `(y, x)` with values ranging from [0, 1] with 0, 0 being top left and 1, 1 being bottom right.
