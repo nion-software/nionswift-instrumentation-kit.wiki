@@ -31,9 +31,14 @@ Passing values to SetValAndConfirm: the 1.0 refers to confirmation; 1.0 is nomin
 The possible control values are available by examining AS2 controls and variables. All units are SI unless otherwise specified in AS2.
 
 ```
-energy_ev = stem.TryGetVal("DriftTubeLoss")
-stem.SetValAndConfirm("DriftTubeLoss", energy_ev + offset, 1.0, 3000)
+as2_control_name = "DriftTubeLoss"
+tolerance_factor = 1.0  # nominal value
+timeout_ms = 3000
+energy_ev = stem.GetVal(as2_control_name)
+offset_ev = 3.0
+stem.SetValAndConfirm(as2_control_name, energy_ev + offset_ev, tolerance_factor, timeout_ms)
 ```
+
 ## Find the Last Scanned Image
 
 TODO
