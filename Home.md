@@ -1,5 +1,13 @@
 Welcome to the nionswift-instrumentation-kit wiki!
 
+# Frame Rate Display
+
+Click on display panel during acquisition, then use the magic keys below to enable the latency/frame-rate display.
+
+- On Windows running locally: Alt-Shift-L
+- On macOS running locally: Option-Shift-L
+- On macOS running Windows remotely (VNC): Command-Shift-L
+
 # Overview
 
 - Supports instrument control with magnification system, cameras (imaging style, spectrum style), scan devices, and video cameras.
